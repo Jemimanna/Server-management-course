@@ -1,5 +1,5 @@
 # H5 Gitar hero
-## Tiivistelmät
+## x) Tiivistelmät
 ### Chacon and Straub 2014: Pro Git, 2ed: 1.3 Getting Started - What is Git?
 * Git tallentaa sen hetkisen tilan `commit` komennolla. Se toimii niin että se ottaa snapshotin siitä, miltä tiedostot näyttävät sillä hetkellä ja tallentaa sen.
 * Jos tiedostoa ei muokattu, Git ei tallenna sitä uudelleen, vaan käyttää aiemmin tallennettua samaa tiedostoa.
@@ -8,11 +8,17 @@
 * Tallennetut tiedot tarkistetaan tarkistussumman avulla -> Git huomaa mahdolliset muutokset.
 * Gitillä on kolme päätilaa: Modified eli tiedostoa on muokattu, Staged eli tiedosto on lisätty menemään seuraavaan committiin ja Committed eli että muutokset on tallennettu.
 * Working tree kohdassa tiedostoja muokataan, staging area kohdassa lisätään ne muutokset, mitä halutaan seuraavaan committiin ja Git directoryyn tallennetaan eri versiot.
+### Oma huomio
+* Git on hyödyllinen ja helppokäyttöinen.
+* Se on hyvä, että tarkistuksia suoritetaan ja ettei turhia tallennuksia tehdä.
 ### git add --all && git commit; git pull && git push
 * Foster (n.d.) kertoo artikkelissaan Git add, commit, and push ja artikkelissa How to add all tracked files in Git, että `git add -all` kohdassa `git add` ottaa muokatut tiedostot ja lisää ne staging areaan ja `--all` lisää kaikki tehdyt muutokset staging areaan, myös uudet, muokatut ja poistetut tiedostot.
 * Fosterin (n.d.) artikkelin Git add, commit, and push mukaan `git commit` komento muuntaa staging areassa olevan sisällön snapshotiksi, joka tallentuu Git-arkiston historiaan.
 * Fosterin (n.d.) artikkelissa How to use git pull kerrotaan, että `git pull` komento päivittää nykyisen paikallisen haaran etähaaraassa olevilla uusimmilla muutoksilla.
 * Fosterin (n.d.) artikkelin Git add, commit, and push mukaan `git push` komento lähettää paikalliset commitit etä repositoryyn esim. GitHubiin.
+### Oma huomio
+* Gitissä on helpot perus komennot, joiden avulla pääsee pitkälle.
+* `push` ja `pull` ovat vähän niin kuin toistensa vastakohdat gitissä.
 
 ## a) Online
 Menin Githubiin ja tein sinne uuden repositoryn.
@@ -40,7 +46,7 @@ Sitten Githubista menin uuteen sunshine-repositoryyni. Sieltä kohdasta code pai
 
 <img width="932" height="487" alt="image" src="https://github.com/user-attachments/assets/553526e7-baf6-493e-9c76-6b92495c5f59" />
 
-Sitten suoritin komennon `git clone git@github.com:Jemimanna/sunshine-repository.git`, joka kloonaisi tiedot.
+Sitten suoritin komennon `git clone git@github.com:Jemimanna/sunshine-repository.git`, joka kloonasi tiedot.
 
 <img width="388" height="83" alt="image" src="https://github.com/user-attachments/assets/2d310299-eace-465b-a20d-36ae0794143f" />
 
@@ -52,7 +58,7 @@ Menin muokkaamaan Githubiin luomaani README.md tiedostoa komennolla `micro READM
 
 <img width="500" height="256" alt="image" src="https://github.com/user-attachments/assets/611d4989-28eb-4416-8cc3-9de0d2abd108" />
 
-Sitten ajoin komennon `git add .` ja `git commit`. Commit messageen laitoin Updating README.md ja tallensin.
+Sitten ajoin komennot `git add .` ja `git commit`. Commit messageen laitoin "Updating README.md" ja tallensin.
 
 <img width="502" height="233" alt="image" src="https://github.com/user-attachments/assets/0119e3f2-3e9b-4272-a683-2a482a5766cd" />
 
@@ -67,6 +73,8 @@ Tämän jälkeen menin repositoryyni Githubissa ja katsoin tulivatko muutokset.
 Tekstin lisäys tuli esiin eli push onnistui!
 
 ## c) Doh!
+Tämän tehtävän suoritukseen käytin tunnilla (26.11.2026) oppimiani asioita ja h5 Gitar Hero vinkkejä kohtaa.
+
 Menin jälleen muokkaamaan README.md tiedostoa komennolla `micro README.md` ja lisäsin sinne jotain outoa tekstiä.
 
 <img width="503" height="242" alt="image" src="https://github.com/user-attachments/assets/8789b75a-b704-463b-9089-f168d0c547a0" />
@@ -88,6 +96,8 @@ Katsoin vielä komennolla `cat README.md`, että muutokset oli poistettu.
 <img width="299" height="47" alt="image" src="https://github.com/user-attachments/assets/1591d6f5-e8ee-4c2e-8a91-9ce2058bc3c7" />
 
 ## d) Tukki
+Tämän tehtävän suoritukseen käytin tunnilla (26.11.2026) oppimiani asioita ja h5 Gitar Hero vinkkejä kohtaa.
+
 Ajoin komennon `git log --patch`, joka näytti kaikki commitit, mitä olin tehnyt. Siellä näkyi myös Githubissa oleva GNU General Public Licence Version 3 kokonaan. Se oli committina ja siinä ei näkynyt, että sitä olisi muokattu mitenkään.
 
 <img width="409" height="248" alt="image" src="https://github.com/user-attachments/assets/7346c56c-be15-4eb9-b63d-d940fc76cd59" />
@@ -101,7 +111,9 @@ Olin lisännyt koulussa nimeni sekä sähköpostini gitin latauksen yhteydessä 
 <img width="347" height="52" alt="image" src="https://github.com/user-attachments/assets/701a13a9-42c4-4f5b-a913-9c277954097f" />
 
 ## e) Gitanbile
-Menin aluksi ansible kansiooni `cd ansible` ja siellä ajoin komennot `git init`, joka alusti ansible kansion versionhallintaan. Sitten lisäsin kaikki tiedostot sinne `git add .` komennolla.
+Tämän tehtävän suoritukseen käytin tunnilla (26.11.2026) oppimiani asioita ja h5 Gitar Hero vinkkejä kohtaa.
+
+Menin aluksi ansible kansiooni `cd ansible` ja siellä ajoin komennon `git init`, joka alusti ansible kansion versionhallintaan. Sitten lisäsin kaikki tiedostot sinne `git add .` komennolla.
 
 <img width="409" height="136" alt="image" src="https://github.com/user-attachments/assets/615c17fc-2667-472b-9b8a-6f62cf0c4528" />
 
@@ -123,7 +135,7 @@ Sitten ajoin `ansible-playbook site.yml -K`, jotta muutokset tulisivat voimaan j
 
 <img width="452" height="35" alt="image" src="https://github.com/user-attachments/assets/932a6279-f26a-4731-a71e-6dcb6048c168" />
 
-Sitten vein muutokset gitillä komennolla `git add` ja tallensin komennolla `git commit`, jonne jälleen laitoin kuvaavan lyhyen tekstin.
+Sitten vein muutokset gitillä komennolla `git add .` ja tallensin komennolla `git commit`, jonne jälleen laitoin kuvaavan lyhyen tekstin.
 
 <img width="362" height="89" alt="image" src="https://github.com/user-attachments/assets/93a5ad46-eea4-4a24-9e64-212564dc1ea4" />
 
@@ -133,7 +145,8 @@ Ajoin vielä `git log --patch`, jotta näkisin tekemäni muutoksen ja siellä se
 
 
 ## Lähteet
+* Chacon, S. & Straub, B. 2014. Getting Started - What is Git?. Pro Git. Luettavissa: https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F. Luettu: 28.11.2026.
 * Foster, G. n.d. Git add, commit, and push. Graphite. Luettavissa: https://graphite.com/guides/git-add-commit-push. Luettu: 28.11.2026.
 * Foster, G. n.d. How to add all tracked files in Git. Graphite. Luettavissa: https://graphite.com/guides/add-all-tracked-files. Luettu: 28.11.2026.
 * Foster, G. n.d. How to use git pull. Graphite. Luettavissa: https://graphite.com/guides/how-to-use-git-pull. Luettu: 28.11.2026.
-* Chacon, S. & Straub, B. 2014. Getting Started - What is Git?. Pro Git. Luettavissa: https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F. Luettu: 28.11.2026.
+* Karvinen, T. 2026. H5 Gitar Hero: Vinkkejä. Terokarvinen. Luettavissa: https://terokarvinen.com/palvelinten-hallinta/#laksyt. Luettu: 28.11.2026.
