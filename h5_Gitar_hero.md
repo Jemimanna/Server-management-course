@@ -149,4 +149,5 @@ Ajoin vielä `git log --patch`, jotta näkisin tekemäni muutoksen ja siellä se
 * Foster, G. n.d. Git add, commit, and push. Graphite. Luettavissa: https://graphite.com/guides/git-add-commit-push. Luettu: 28.11.2026.
 * Foster, G. n.d. How to add all tracked files in Git. Graphite. Luettavissa: https://graphite.com/guides/add-all-tracked-files. Luettu: 28.11.2026.
 * Foster, G. n.d. How to use git pull. Graphite. Luettavissa: https://graphite.com/guides/how-to-use-git-pull. Luettu: 28.11.2026.
+* Github. Luettavissa: https://github.com/. Luettu: 28.11.2026.
 * Karvinen, T. 2026. H5 Gitar Hero: Vinkkejä. Terokarvinen. Luettavissa: https://terokarvinen.com/palvelinten-hallinta/#laksyt. Luettu: 28.11.2026.
