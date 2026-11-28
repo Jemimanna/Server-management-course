@@ -32,7 +32,7 @@ Asetin nimeksi sunshine-repository ja kuvaavan tekstin. Jätin näkyvyyden Publi
 <img width="914" height="477" alt="image" src="https://github.com/user-attachments/assets/bd47c93b-8083-4844-a289-6cd6a3175d8b" />
 
 ## b) Dolly
-Tämän tehtävän suoritukseen käytin tunnilla (26.11.2026) oppimiani asioita ja h5 Gitar Hero vinkkejä kohtaa.
+Tämän tehtävän suoritukseen käytin Palvelinten hallinta tunnilla (26.11.2026) oppimiani asioita ja h5 Gitar Hero vinkkejä kohtaa.
 
 Aluksi menin hakemaan olemassa olevani SSH public key. Tein tämän komennolla ensin menemällä ssh kansioon `cd .ssh` ja siellä `ls`, jotta näin avaimeni nimen. Sitten `cat id_ed25519.pub`, jotta näen avaimen sisällön. Kopioin avaimen ja siirryin Githubiin.
 
@@ -73,7 +73,7 @@ Tämän jälkeen menin repositoryyni Githubissa ja katsoin tulivatko muutokset.
 Tekstin lisäys tuli esiin eli push onnistui!
 
 ## c) Doh!
-Tämän tehtävän suoritukseen käytin tunnilla (26.11.2026) oppimiani asioita ja h5 Gitar Hero vinkkejä kohtaa.
+Tämän tehtävän suoritukseen käytin Palvelinten hallinta tunnilla (26.11.2026) oppimiani asioita ja h5 Gitar Hero vinkkejä kohtaa.
 
 Menin jälleen muokkaamaan README.md tiedostoa komennolla `micro README.md` ja lisäsin sinne jotain outoa tekstiä.
 
@@ -96,7 +96,7 @@ Katsoin vielä komennolla `cat README.md`, että muutokset oli poistettu.
 <img width="299" height="47" alt="image" src="https://github.com/user-attachments/assets/1591d6f5-e8ee-4c2e-8a91-9ce2058bc3c7" />
 
 ## d) Tukki
-Tämän tehtävän suoritukseen käytin tunnilla (26.11.2026) oppimiani asioita ja h5 Gitar Hero vinkkejä kohtaa.
+Tämän tehtävän suoritukseen käytin Palvelinten hallinta tunnilla (26.11.2026) oppimiani asioita ja h5 Gitar Hero vinkkejä kohtaa.
 
 Ajoin komennon `git log --patch`, joka näytti kaikki commitit, mitä olin tehnyt. Siellä näkyi myös Githubissa oleva GNU General Public Licence Version 3 kokonaan. Se oli committina ja siinä ei näkynyt, että sitä olisi muokattu mitenkään.
 
@@ -111,7 +111,7 @@ Olin lisännyt koulussa nimeni sekä sähköpostini gitin latauksen yhteydessä 
 <img width="347" height="52" alt="image" src="https://github.com/user-attachments/assets/701a13a9-42c4-4f5b-a913-9c277954097f" />
 
 ## e) Gitanbile
-Tämän tehtävän suoritukseen käytin tunnilla (26.11.2026) oppimiani asioita ja h5 Gitar Hero vinkkejä kohtaa.
+Tämän tehtävän suoritukseen käytin Palvelinten hallinta tunnilla (26.11.2026) oppimiani asioita ja h5 Gitar Hero vinkkejä kohtaa.
 
 Menin aluksi ansible kansiooni `cd ansible` ja siellä ajoin komennon `git init`, joka alusti ansible kansion versionhallintaan. Sitten lisäsin kaikki tiedostot sinne `git add .` komennolla.
 
